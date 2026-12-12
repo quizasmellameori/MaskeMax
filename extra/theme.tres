@@ -1,0 +1,7 @@
+[gd_resource type="Theme" format=3 uid="uid://cxmx36hjvtdyg"]
+
+[ext_resource type="FontFile" uid="uid://ctoj13afrfxl1" path="res://extra/ImpactfulBits.ttf" id="1_lq0v5"]
+
+[resource]
+Button/font_sizes/font_size = 80
+Button/fonts/font = ExtResource("1_lq0v5")

@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://b6atmw4nqinxv"]
+
+[ext_resource type="Script" uid="uid://dnnxlyt47o64e" path="res://skip.gd" id="1_llo3k"]
+[ext_resource type="PackedScene" uid="uid://bnex3a4rfwe5c" path="res://levels/postintro.tscn" id="2_mprjv"]
+
+[node name="Node2D" type="Node2D" unique_id=29547847]
+script = ExtResource("1_llo3k")
+strong = ExtResource("2_mprjv")

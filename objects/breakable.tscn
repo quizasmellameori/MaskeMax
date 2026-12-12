@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://prbqceux3lkd"]
+
+[ext_resource type="Texture2D" uid="uid://chxeahloly4v0" path="res://objects/breakable.png" id="1_3e73x"]
+[ext_resource type="Script" uid="uid://edj2x5mnjmq6" path="res://objects/breakable.gd" id="1_8dhiu"]
+[ext_resource type="AudioStream" uid="uid://bcrau18beo674" path="res://objects/Punch_heavy_1.wav" id="3_qfpyn"]
+[ext_resource type="AudioStream" uid="uid://dm2dart60cycd" path="res://objects/Punch_heavy (1).ogg" id="4_kb2hq"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8dhiu"]
+size = Vector2(16, 16)
+
+[node name="breakable" type="Node2D" unique_id=100378331]
+script = ExtResource("1_8dhiu")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=150086493]
+texture = ExtResource("1_3e73x")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1423026530 groups=["hurtbox"]]
+unique_name_in_owner = true
+collision_layer = 2
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1949112680]
+shape = SubResource("RectangleShape2D_8dhiu")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=2051235469]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=865027044]
+shape = SubResource("RectangleShape2D_8dhiu")
+
+[node name="PunchHeavy1" type="AudioStreamPlayer" parent="." unique_id=1866796776]
+stream = ExtResource("3_qfpyn")
+volume_db = -5.0
+
+[node name="PunchHeavy(1)" type="AudioStreamPlayer" parent="." unique_id=2070561836]
+stream = ExtResource("4_kb2hq")
+volume_db = -5.0
+
+[connection signal="area_entered" from="Area2D" to="." method="_on_area_2d_area_entered"]
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]

@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://e355ipjrl0qq"]
+
+[ext_resource type="Script" uid="uid://c3nm3v51qgcxk" path="res://potion.gd" id="1_gnnrk"]
+[ext_resource type="Texture2D" uid="uid://bfd4pgtlebu5k" path="res://icon.svg" id="2_g1bnb"]
+
+[node name="potion" type="Control" unique_id=1212355118]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -1023.0
+offset_bottom = -520.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_gnnrk")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1488005605]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("2_g1bnb")
+
+[connection signal="focus_entered" from="." to="." method="_on_focus_entered"]
+[connection signal="focus_exited" from="." to="." method="_on_focus_exited"]
+[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]

@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://ms355itxraaf"]
+
+[ext_resource type="FontFile" uid="uid://ctoj13afrfxl1" path="res://extra/ImpactfulBits.ttf" id="1_etd4n"]
+[ext_resource type="Script" uid="uid://cuqqa3xdnf1jk" path="res://extra/dialogues/text.gd" id="2_4xhxi"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_4xhxi"]
+font = ExtResource("1_etd4n")
+outline_size = 5
+outline_color = Color(0, 0, 0, 1)
+shadow_size = 3
+shadow_color = Color(0, 0, 0, 1)
+shadow_offset = Vector2(0, 2)
+
+[node name="text1" type="Label" unique_id=1860816912]
+offset_left = 146.0
+offset_top = 425.0
+offset_right = 432.0
+offset_bottom = 482.0
+text = "Select one stat potion to
+ cranked up to eleven
+"
+label_settings = SubResource("LabelSettings_4xhxi")
+script = ExtResource("2_4xhxi")

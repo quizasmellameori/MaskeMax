@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://cumpj7vht1roi"]
+
+[ext_resource type="Texture2D" uid="uid://dm01ham3fyfcb" path="res://vfx/landthing1.png" id="1_2j16h"]
+[ext_resource type="Texture2D" uid="uid://cd4xqbrcqpf5d" path="res://vfx/landthing2.png" id="2_sli4o"]
+[ext_resource type="Texture2D" uid="uid://ciobhue6efru4" path="res://vfx/landthing3.png" id="3_q2a37"]
+[ext_resource type="Texture2D" uid="uid://xgue0gsce22j" path="res://vfx/landthing4.png" id="4_gymn8"]
+[ext_resource type="Script" uid="uid://g1508xfk56uj" path="res://landvfx.gd" id="5_0b0tg"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_4v8j3"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_2j16h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_sli4o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_q2a37")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_gymn8")
+}],
+"loop": false,
+"name": &"default",
+"speed": 15.0
+}]
+
+[node name="landvfx" type="AnimatedSprite2D" unique_id=642712427]
+z_index = -1
+sprite_frames = SubResource("SpriteFrames_4v8j3")
+frame = 3
+frame_progress = 1.0
+script = ExtResource("5_0b0tg")
+
+[connection signal="animation_finished" from="." to="." method="_on_animation_finished"]

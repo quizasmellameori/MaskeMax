@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://ce7lkqkugaaq0"]
+
+[ext_resource type="Script" uid="uid://csynp1sh3vjfb" path="res://extra/video_stream_player.gd" id="1_qkunf"]
+
+[node name="Node2D" type="Node2D" unique_id=2104420010]
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="." unique_id=1070674670]
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_qkunf")

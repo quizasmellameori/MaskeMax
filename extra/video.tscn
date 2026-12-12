@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://c2312dpxjj3dq"]
+
+[ext_resource type="Script" uid="uid://duhhkifp1pdkv" path="res://video_stream_player.gd" id="1_5nf2q"]
+[ext_resource type="VideoStream" uid="uid://js3gidwa05ci" path="res://extra/intro.ogv" id="1_ejrn0"]
+[ext_resource type="Texture2D" uid="uid://bpc406k0dpr8e" path="res://levels/paralax/cloacasbg.png" id="4_1hbpl"]
+[ext_resource type="PackedScene" uid="uid://bnex3a4rfwe5c" path="res://levels/postintro.tscn" id="4_pppqr"]
+
+[node name="video" type="Node2D" unique_id=1482560819]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=879002765]
+zoom = Vector2(0.95, 0.95)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=179808886]
+position = Vector2(20, 0.9999771)
+scale = Vector2(2.2183332, 2.0611112)
+texture = ExtResource("4_1hbpl")
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="." unique_id=1608256162]
+offset_left = -513.0
+offset_top = -354.0
+offset_right = 513.0
+offset_bottom = 352.0
+stream = ExtResource("1_ejrn0")
+script = ExtResource("1_5nf2q")
+strong = ExtResource("4_pppqr")
+
+[connection signal="finished" from="VideoStreamPlayer" to="VideoStreamPlayer" method="_on_finished"]

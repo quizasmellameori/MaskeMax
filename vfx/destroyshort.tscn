@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://cyp44bj08e5xl"]
+
+[ext_resource type="Texture2D" uid="uid://brvfmauf80na0" path="res://vfx/destroy.png" id="1_xabb4"]
+[ext_resource type="Script" uid="uid://0v0ii08evla3" path="res://vfx/destroyshort.gd" id="2_8dli3"]
+[ext_resource type="AudioStream" uid="uid://bcrau18beo674" path="res://objects/Punch_heavy_1.wav" id="3_ynmrt"]
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_eh5ai"]
+particle_flag_disable_z = true
+angle_min = -720.0
+angle_max = 720.0
+direction = Vector3(0, 2, 0)
+spread = 25.0
+initial_velocity_min = -60.0
+initial_velocity_max = -30.0
+angular_velocity_min = -294.42
+angular_velocity_max = 235.53998
+gravity = Vector3(0, 250, 0)
+tangential_accel_min = -30.000002
+tangential_accel_max = 29.999996
+scale_max = 2.0
+hue_variation_min = -2.2351742e-08
+hue_variation_max = -2.2351742e-08
+
+[node name="GPUParticles2D" type="GPUParticles2D" unique_id=1550634393]
+z_index = 3
+position = Vector2(64, 61)
+scale = Vector2(5.4800005, 3.72)
+amount = 5
+texture = ExtResource("1_xabb4")
+lifetime = 3.0
+one_shot = true
+explosiveness = 1.0
+fixed_fps = 12
+process_material = SubResource("ParticleProcessMaterial_eh5ai")
+script = ExtResource("2_8dli3")
+
+[node name="PunchHeavy1" type="AudioStreamPlayer" parent="." unique_id=654792439]
+stream = ExtResource("3_ynmrt")
