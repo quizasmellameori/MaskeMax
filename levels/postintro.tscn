@@ -96,7 +96,6 @@ sources/1 = SubResource("TileSetAtlasSource_l2254")
 
 [node name="cloacas" type="Node2D" unique_id=1962490833]
 script = ExtResource("1_b8n0t")
-strong = ExtResource("2_ohfvw")
 
 [node name="max" parent="." unique_id=1713168888 instance=ExtResource("1_guaiw")]
 position = Vector2(479, 491)

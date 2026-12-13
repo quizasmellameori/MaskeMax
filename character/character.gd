@@ -25,7 +25,7 @@ signal hpchange
 @onready var walk: AudioStreamPlayer = $Footsteps
 @onready var swoon: AudioStreamPlayer = $"724716GreyfeatherSwordSlashEnergyWave"
 
-@export var strong: PackedScene
+@export_file ("*.tscn") var strong: String
 
 @onready var landvfx = load("res://vfx/landvfx.tscn")
 
